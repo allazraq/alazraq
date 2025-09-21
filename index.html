@@ -625,6 +625,277 @@
             75% { transform: translate(-100px, calc(100vh - 200px)); }
         }
 
+        /* Diagnostic Test Styles */
+        .diagnostic-test-container {
+            display: none;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+
+        .notification {
+            background: #ffebee;
+            color: #d32f2f;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 600;
+            border: 2px solid #ffcdd2;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .station-title {
+            font-size: 1.5rem;
+            color: #1565c0;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .question-container {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .question-text {
+            font-size: 1.2rem;
+            color: #333;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .options-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .option-btn {
+            background: #e3f2fd;
+            color: #1565c0;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Tajawal', sans-serif !important;
+        }
+
+        .option-btn:hover {
+            background: #bbdefb;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(33, 150, 243, 0.3);
+        }
+
+        .timer-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .timer-bar {
+            width: 100%;
+            height: 10px;
+            background: #e0e0e0;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .timer-progress {
+            height: 100%;
+            background: #2196f3;
+            border-radius: 5px;
+            transition: width 0.1s linear;
+        }
+
+        .timer-text {
+            margin-right: 10px;
+            font-weight: 600;
+            color: #1565c0;
+        }
+
+        .progress-container {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        .progress-text {
+            color: #666;
+            font-weight: 600;
+        }
+
+        .result-container {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            text-align: center;
+            border: 2px solid #c8e6c9;
+        }
+
+        .result-title {
+            font-size: 1.3rem;
+            color: #2e7d32;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .result-text {
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .result-score {
+            font-size: 1.5rem;
+            color: #1565c0;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .next-btn {
+            background: linear-gradient(135deg, #2196f3, #1976d2);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Tajawal', sans-serif !important;
+        }
+
+        .next-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(33, 150, 243, 0.3);
+        }
+
+        .test-finished {
+            background: #e8f5e9;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid #c8e6c9;
+        }
+
+        .test-finished-title {
+            font-size: 1.8rem;
+            color: #2e7d32;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .test-finished-text {
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .final-score {
+            font-size: 2rem;
+            color: #1565c0;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .back-to-dashboard-btn {
+            background: linear-gradient(135deg, #2196f3, #1976d2);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Tajawal', sans-serif !important;
+        }
+
+        .back-to-dashboard-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(33, 150, 243, 0.3);
+        }
+
+        .test-already-taken {
+            background: #fff3e0;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid #ffe0b2;
+        }
+
+        .test-already-taken-title {
+            font-size: 1.8rem;
+            color: #e65100;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .test-already-taken-text {
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .test-results-summary {
+            background: #e3f2fd;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            border: 2px solid #bbdefb;
+        }
+
+        .test-results-summary-title {
+            font-size: 1.3rem;
+            color: #1565c0;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .test-results-summary-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed #bbdefb;
+        }
+
+        .test-results-summary-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .test-results-summary-label {
+            color: #333;
+        }
+
+        .test-results-summary-value {
+            color: #1565c0;
+            font-weight: 600;
+        }
+
         /* Responsive Design */
         @media (max-width: 768px) {
             .welcome-title {
@@ -655,6 +926,15 @@
             .profile-options {
                 flex-direction: column;
                 gap: 20px;
+            }
+            
+            .options-container {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .option-btn {
+                width: 100%;
             }
         }
     </style>
@@ -894,40 +1174,177 @@
             <button class="back-btn" onclick="backToDashboard()">العودة</button>
             <h2>الاختبار التشخيصي</h2>
         </div>
-        <div class="test-container">
-            <h3 class="test-title">اختبار تشخيصي في الرياضيات والفيزياء</h3>
-            
-            <div class="test-subjects">
-                <div class="subject-badge">الرياضيات</div>
-                <div class="subject-badge">الفيزياء</div>
+        
+        <div id="diagnosticTestContainer" class="diagnostic-test-container">
+            <!-- Initial notification -->
+            <div id="initialNotification" class="notification">
+                ولوجك للإختبار هذه المرة هي فرصتك الوحيدة , فأجب بتأنٍ و جدية
             </div>
             
-            <div class="test-date">سيتم رفع الاختبار في 20 سبتمبر</div>
-            
-            <div class="countdown-container" id="countdown">
-                <div class="countdown-item">
-                    <span class="countdown-number" id="days">00</span>
-                    <span class="countdown-label">يوم</span>
+            <!-- Station 1: الصحة والجاهزية النفسية -->
+            <div id="station1Container" style="display: none;">
+                <h3 class="station-title">محطة الصحة و الجاهزية النفسية</h3>
+                
+                <div class="progress-container">
+                    <span class="progress-text">السؤال <span id="station1QuestionNumber">1</span> من 10</span>
                 </div>
-                <div class="countdown-item">
-                    <span class="countdown-number" id="hours">00</span>
-                    <span class="countdown-label">ساعة</span>
+                
+                <div class="question-container">
+                    <p class="question-text" id="station1QuestionText"></p>
+                    
+                    <div class="options-container">
+                        <button class="option-btn" onclick="answerStation1Question('yes')">نعم</button>
+                        <button class="option-btn" onclick="answerStation1Question('no')">لا</button>
+                    </div>
                 </div>
-                <div class="countdown-item">
-                    <span class="countdown-number" id="minutes">00</span>
-                    <span class="countdown-label">دقيقة</span>
-                </div>
-                <div class="countdown-item">
-                    <span class="countdown-number" id="seconds">00</span>
-                    <span class="countdown-label">ثانية</span>
+                
+                <div class="timer-container">
+                    <span class="timer-text">الوقت المتبقي:</span>
+                    <div class="timer-bar">
+                        <div id="station1TimerProgress" class="timer-progress"></div>
+                    </div>
                 </div>
             </div>
             
-            <p class="test-message">
-                هذا الاختبار التشخيصي مصمم لتقييم مستواك في مادتي الرياضيات والفيزياء.<br>
-                سيتم إتاحة الاختبار في التاريخ المحدد، وستتمكن من أدائه خلال فترة زمنية محددة.<br>
-                نتمنى لك التوفيق!
-            </p>
+            <!-- Station 1 Results -->
+            <div id="station1Results" style="display: none;">
+                <div class="result-container">
+                    <h3 class="result-title">نتيجة محطة الصحة والجاهزية النفسية</h3>
+                    <p class="result-text" id="station1ResultText"></p>
+                    <button class="next-btn" onclick="startStation2()">المحطة التالية</button>
+                </div>
+            </div>
+            
+            <!-- Station 2: الجانب المعرفي -->
+            <div id="station2Container" style="display: none;">
+                <h3 class="station-title">المحطة الثانية , الجانب المعرفي</h3>
+                
+                <!-- Physics Test -->
+                <div id="physicsTestContainer">
+                    <h4 class="station-title">اختبار الفيزياء</h4>
+                    
+                    <div class="progress-container">
+                        <span class="progress-text">السؤال <span id="physicsQuestionNumber">1</span> من 10</span>
+                    </div>
+                    
+                    <div class="question-container">
+                        <p class="question-text" id="physicsQuestionText"></p>
+                        
+                        <div class="options-container" id="physicsOptionsContainer">
+                            <!-- Options will be dynamically added -->
+                        </div>
+                    </div>
+                    
+                    <div class="timer-container">
+                        <span class="timer-text">الوقت المتبقي:</span>
+                        <div class="timer-bar">
+                            <div id="physicsTimerProgress" class="timer-progress"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Physics Results -->
+                <div id="physicsResults" style="display: none;">
+                    <div class="result-container">
+                        <h3 class="result-title">نتيجة اختبار الفيزياء</h3>
+                        <p class="result-score">الدرجة: <span id="physicsScore">0</span>/20</p>
+                        <button class="next-btn" onclick="startMathTest()">الاختبار التالي</button>
+                    </div>
+                </div>
+                
+                <!-- Math Test -->
+                <div id="mathTestContainer" style="display: none;">
+                    <h4 class="station-title">اختبار الرياضيات</h4>
+                    
+                    <div class="progress-container">
+                        <span class="progress-text">السؤال <span id="mathQuestionNumber">1</span> من 10</span>
+                    </div>
+                    
+                    <div class="question-container">
+                        <p class="question-text" id="mathQuestionText"></p>
+                        
+                        <div class="options-container" id="mathOptionsContainer">
+                            <!-- Options will be dynamically added -->
+                        </div>
+                    </div>
+                    
+                    <div class="timer-container">
+                        <span class="timer-text">الوقت المتبقي:</span>
+                        <div class="timer-bar">
+                            <div id="mathTimerProgress" class="timer-progress"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Math Results -->
+                <div id="mathResults" style="display: none;">
+                    <div class="result-container">
+                        <h3 class="result-title">نتيجة اختبار الرياضيات</h3>
+                        <p class="result-score">الدرجة: <span id="mathScore">0</span>/20</p>
+                        <button class="next-btn" onclick="showFinalResults">عرض النتائج النهائية</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Final Results -->
+            <div id="finalResults" style="display: none;">
+                <div class="test-finished">
+                    <h3 class="test-finished-title">انتهى الاختبار التشخيصي</h3>
+                    <p class="test-finished-text">لقد أكملت جميع أجزاء الاختبار التشخيصي بنجاح</p>
+                    
+                    <div class="test-results-summary">
+                        <h4 class="test-results-summary-title">ملخص النتائج</h4>
+                        <div class="test-results-summary-item">
+                            <span class="test-results-summary-label">محطة الصحة والجاهزية النفسية:</span>
+                            <span class="test-results-summary-value" id="station1FinalScore">0/10</span>
+                        </div>
+                        <div class="test-results-summary-item">
+                            <span class="test-results-summary-label">اختبار الفيزياء:</span>
+                            <span class="test-results-summary-value" id="physicsFinalScore">0/20</span>
+                        </div>
+                        <div class="test-results-summary-item">
+                            <span class="test-results-summary-label">اختبار الرياضيات:</span>
+                            <span class="test-results-summary-value" id="mathFinalScore">0/20</span>
+                        </div>
+                        <div class="test-results-summary-item">
+                            <span class="test-results-summary-label">الدرجة الكلية:</span>
+                            <span class="test-results-summary-value" id="totalFinalScore">0/50</span>
+                        </div>
+                    </div>
+                    
+                    <button class="back-to-dashboard-btn" onclick="backToDashboard()">العودة للرئيسية</button>
+                </div>
+            </div>
+            
+            <!-- Test Already Taken -->
+            <div id="testAlreadyTaken" style="display: none;">
+                <div class="test-already-taken">
+                    <h3 class="test-already-taken-title">لا يمكنك خوض الإختبار مجددا</h3>
+                    <p class="test-already-taken-text">لقد قمت بأداء الاختبار التشخيصي مسبقاً ولا يمكنك إعادته مرة أخرى</p>
+                    
+                    <div class="test-results-summary">
+                        <h4 class="test-results-summary-title">نتائج الاختبار السابق</h4>
+                        <div class="test-results-summary-item">
+                            <span class="test-results-summary-label">محطة الصحة والجاهزية النفسية:</span>
+                            <span class="test-results-summary-value" id="station1PreviousScore">0/10</span>
+                        </div>
+                        <div class="test-results-summary-item">
+                            <span class="test-results-summary-label">اختبار الفيزياء:</span>
+                            <span class="test-results-summary-value" id="physicsPreviousScore">0/20</span>
+                        </div>
+                        <div class="test-results-summary-item">
+                            <span class="test-results-summary-label">اختبار الرياضيات:</span>
+                            <span class="test-results-summary-value" id="mathPreviousScore">0/20</span>
+                        </div>
+                        <div class="test-results-summary-item">
+                            <span class="test-results-summary-label">الدرجة الكلية:</span>
+                            <span class="test-results-summary-value" id="totalPreviousScore">0/50</span>
+                        </div>
+                    </div>
+                    
+                    <button class="back-to-dashboard-btn" onclick="backToDashboard()">العودة للرئيسية</button>
+                </div>
+            </div>
         </div>
     </div>
 
@@ -999,9 +1416,9 @@
             document.getElementById('dashboard').style.display = 'none';
             document.getElementById(roomName + 'Room').style.display = 'block';
             
-            // Start countdown if test room is opened
+            // Initialize diagnostic test if test room is opened
             if (roomName === 'test') {
-                startCountdown();
+                initDiagnosticTest();
             }
         }
         
@@ -1089,47 +1506,564 @@
             }
         });
         
-        // Countdown function
-        function startCountdown() {
-            // Set the date we're counting down to (September 20 of the current year)
-            const currentYear = new Date().getFullYear();
-            let testDate = new Date(currentYear, 8, 20); // Month is 0-indexed (8 = September)
-            
-            // If September 20 has already passed this year, use next year
-            if (testDate < new Date()) {
-                testDate = new Date(currentYear + 1, 8, 20);
+        // Diagnostic Test Functions
+        let station1Questions = [
+            { text: "هل تعتبر اصدقاءك مصدر دعم ام لا" },
+            { text: "هل تدعمك اسرتك للمضي قدما في الدراسة" },
+            { text: "هل انت ممتن لوضعيتك الإجتماعية" },
+            { text: "هل تثق في قدراتك في حل التمارين ذات المستوى العالِ" },
+            { text: "هل تعتبر نفسك تلميذا يقتدى به" },
+            { text: "هل التعلم من الخطأ اولى لك من العلامات التي تحصل عليها" },
+            { text: "شخصيتك مكتملة , لدرجة انك تمقت تقليد باقي التلاميذ" },
+            { text: "هل تتابع بعض صناع المحتوى و لا تؤثر عليك حياتهم الوردية" },
+            { text: "هل تثق بنفسك و انت امام ورقة الإمتحان و تحت الضغط" },
+            { text: "هل كانت إجاباتك صريحة ام لا" }
+        ];
+        
+        let physicsQuestions = [
+            { 
+                text: "ما هي الفيزياء", 
+                options: [
+                    "الفيزياء هو العلم الذي يفسر كيفية عمل الكون من خلال دراسة المادة والطاقة وتفاعلاتهما.",
+                    "الفيزياء هي العلم الذي يدرس تكوين العناصر الكيميائية والتفاعلات بينها"
+                ],
+                correct: 0
+            },
+            { 
+                text: "ما هو تعريف النوع الكيميائي", 
+                options: [
+                    "النوع الكيميائي هو مجموعة من الجسيمات المختلفة في التركيب لكنها تتفاعل بنفس الطريقة",
+                    "النوع الكيميائي هو مجموعة من الجسيمات المتشابهة في التركيب والخواص."
+                ],
+                correct: 1
+            },
+            { 
+                text: "ما هو قانون الغازات المثالية", 
+                options: [
+                    "PV=nRT",
+                    "n=vg/vm"
+                ],
+                correct: 0
+            },
+            { 
+                text: "ما هو تعريف الغاز المثالي", 
+                options: [
+                    "الغاز المثالي هو غاز افتراضي يتكوّن من جسيمات دقيقة تتحرك عشوائيًا، لا تتفاعل فيما بينها إلا بالتصادمات المرنة، ولا تشغل أي حجم خاص بها.",
+                    "الغاز المثالي هو غاز حقيقي تتفاعل جزيئاته بقوى تجاذب قوية دائمًا."
+                ],
+                correct: 0
+            },
+            { 
+                text: "ماهو عدد افوغادرو", 
+                options: [
+                    "عدد أفوجادرو هو عدد الجرامات الموجودة في مول واحد من المادة.",
+                    "عدد أفوجادرو هو عدد الجسيمات (ذرات أو جزيئات أو أيونات) الموجودة في مول واحد من المادة."
+                ],
+                correct: 1
+            },
+            { 
+                text: "ما هي كمية المادة بإختصار", 
+                options: [
+                    "كمية المادة هي عدد المولات التي تعبر عن عدد الجسيمات في عينة من المادة.",
+                    "كمية المادة هي حجم العينة من المادة بوحدة اللتر."
+                ],
+                correct: 0
+            },
+            { 
+                text: "ما هو المحلول التجاري كيميائيا", 
+                options: [
+                    "المحلول التجاري هو محلول مركز يُستخدم لتحضير محاليل مخففة.",
+                    "المحلول التجاري هو محلول مخفف يُستخدم مباشرة دون أي تحضير."
+                ],
+                correct: 0
+            },
+            { 
+                text: "ما هو قانون التمديد", 
+                options: [
+                    "C1 V1 = C2 V2",
+                    "C1 + V1 = C2 + V2"
+                ],
+                correct: 0
+            },
+            { 
+                text: "ما هو تعريف معامل التمديد", 
+                options: [
+                    "معامل التمديد هو نسبة الحجم الكلي بعد التمديد إلى الحجم الأصلي.",
+                    "معامل التمديد هو نسبة الكتلة الكلية للمذاب إلى الحجم الأصلي للمحلول"
+                ],
+                correct: 0
+            },
+            { 
+                text: "هل يمكن يمديد محلول بمحلول", 
+                options: [
+                    "نعم",
+                    "لا"
+                ],
+                correct: 1
+            }
+        ];
+        
+        let mathQuestions = [
+            { 
+                text: "ما هو تعريف الدالة", 
+                options: [
+                    "الدالة هي **علاقة رياضية تربط كل عنصر من مجموعة (المجال) بعنصر وحيد من مجموعة أخرى (المستقر)**.",
+                    "الدالة هي علاقة تربط كل عنصر من المجال بعدة عناصر مختلفة من المستقر."
+                ],
+                correct: 0
+            },
+            { 
+                text: "ما هو تعريف مجموعة تعريف دالة", 
+                options: [
+                    "مجموعة تعريف دالة هي **المجموعة التي تضم كل القيم المسموح إدخالها في الدالة دون أن تجعلها غير معرفة**.",
+                    "مجموعة تعريف دالة هي المجموعة التي تضم كل القيم الناتجة عن الدالة."
+                ],
+                correct: 0
+            },
+            { 
+                text: "كيف يمكن للدالة ان تعرف", 
+                options: [
+                    "دستور , مجال تعريف, منحنى ممثل , جدول تغيرات, جدول إشارة , جدول قيم",
+                    "دستور , منحنى ممثل , جدول تغيرات, جدول إشارة , جدول قيم"
+                ],
+                correct: 1
+            },
+            { 
+                text: "ماذا نقصد بحلول معادلة بيانيا", 
+                options: [
+                    "نقصد بحلول معادلة بيانياً **النقاط التي يكون تمثيلها البياني مشتركاً مع محور السينات (x) أو مع تمثيل بياني آخر**، أي القيم التي تحقق المعادلة عند تقاطع المنحنى مع المحور أو مع الرسم الآخر.",
+                    "الحلول بيانياً هي النقاط التي لا يمسها التمثيل البياني إطلاقاً."
+                ],
+                correct: 0
+            },
+            { 
+                text: "ماذا نقصد بمناقشة حلول معادلة افقيا", 
+                options: [
+                    "مناقشة حلول معادلة أفقياً هي دراسة تقاطع المنحنى مع مستقيمات موازية لمحور x",
+                    "مناقشة حلول معادلة أفقياً هي دراسة تقاطع المنحنى مع محور y"
+                ],
+                correct: 0
+            },
+            { 
+                text: "ما هو الفرق بين المجال و المجموعة", 
+                options: [
+                    "المجال قيم محدودة , المجموعة عكس ذلك",
+                    "المجال  قيم غير  محدودة , المجموعة عكس ذلك"
+                ],
+                correct: 1
+            },
+            { 
+                text: "ما هي مجموعات الاعداد", 
+                options: [
+                    "مجموعات الأعداد هي تصنيفات للأعداد حسب خصائصها: طبيعية، صحيحة، نسبية، حقيقية، وعقدية.",
+                    "مجموعات الأعداد هي فقط الأعداد السالبة والموجبة بدون الصفر."
+                ],
+                correct: 0
+            },
+            { 
+                text: "ماذا نقصد بالقيم الممنوعة لدالة", 
+                options: [
+                    "القيم الممنوعة لدالة هي **القيم التي لا يمكن إدخالها في الدالة لأنها تجعلها غير معرفة**، مثل القيم التي تجعل المقام صفرًا أو الجذر التربيعي لعدد سالب.",
+                    "القيم الممنوعة لدالة هي القيم التي تعطينا أكبر قيمة للدالة."
+                ],
+                correct: 0
+            },
+            { 
+                text: "ما هي الكتابة العلمية", 
+                options: [
+                    "الكتابة العلمية هي طريقة تمثيل الأعداد الكبيرة أو الصغيرة جدًا بصيغة أسية لتسهيل الحساب والقراءة.",
+                    "الكتابة العلمية هي طريقة تمثيل الأعداد لتغيير قيمتها دون حفظ النسبة الحقيقية."
+                ],
+                correct: 0
+            },
+            { 
+                text: "ما هي الدائرة المثلثية", 
+                options: [
+                    "الدائرة المثلثية هي دائرة نصف قطرها 1 تُستخدم لتمثيل الزوايا وإيجاد قيم الجيب وجيب التمام لكل زاوية.",
+                    "الدائرة المثلثية هي دائرة نصف قطرها 2 تُستخدم لحساب الجيوب فقط."
+                ],
+                correct: 0
+            }
+        ];
+        
+        let station1Answers = [];
+        let physicsAnswers = [];
+        let mathAnswers = [];
+        let currentStation1Question = 0;
+        let currentPhysicsQuestion = 0;
+        let currentMathQuestion = 0;
+        let station1Timer;
+        let physicsTimer;
+        let mathTimer;
+        
+        function initDiagnosticTest() {
+            // Check if test has been taken before
+            const testTaken = localStorage.getItem('diagnosticTestTaken');
+            if (testTaken === 'true') {
+                showTestAlreadyTaken();
+                return;
             }
             
-            // Update the count down every 1 second
-            const countdownInterval = setInterval(function() {
-                // Get today's date and time
-                const now = new Date().getTime();
+            // Reset all variables
+            station1Answers = [];
+            physicsAnswers = [];
+            mathAnswers = [];
+            currentStation1Question = 0;
+            currentPhysicsQuestion = 0;
+            currentMathQuestion = 0;
+            
+            // Show diagnostic test container
+            document.getElementById('diagnosticTestContainer').style.display = 'block';
+            
+            // Show initial notification
+            document.getElementById('initialNotification').style.display = 'block';
+            
+            // Hide all other sections
+            document.getElementById('station1Container').style.display = 'none';
+            document.getElementById('station1Results').style.display = 'none';
+            document.getElementById('station2Container').style.display = 'none';
+            document.getElementById('physicsTestContainer').style.display = 'block';
+            document.getElementById('physicsResults').style.display = 'none';
+            document.getElementById('mathTestContainer').style.display = 'none';
+            document.getElementById('mathResults').style.display = 'none';
+            document.getElementById('finalResults').style.display = 'none';
+            document.getElementById('testAlreadyTaken').style.display = 'none';
+            
+            // Start station 1 after 3 seconds
+            setTimeout(startStation1, 3000);
+        }
+        
+        function showTestAlreadyTaken() {
+            // Show diagnostic test container
+            document.getElementById('diagnosticTestContainer').style.display = 'block';
+            
+            // Hide all other sections
+            document.getElementById('initialNotification').style.display = 'none';
+            document.getElementById('station1Container').style.display = 'none';
+            document.getElementById('station1Results').style.display = 'none';
+            document.getElementById('station2Container').style.display = 'none';
+            document.getElementById('physicsTestContainer').style.display = 'none';
+            document.getElementById('physicsResults').style.display = 'none';
+            document.getElementById('mathTestContainer').style.display = 'none';
+            document.getElementById('mathResults').style.display = 'none';
+            document.getElementById('finalResults').style.display = 'none';
+            
+            // Show test already taken section
+            document.getElementById('testAlreadyTaken').style.display = 'block';
+            
+            // Load previous results
+            const previousResults = JSON.parse(localStorage.getItem('diagnosticTestResults'));
+            if (previousResults) {
+                document.getElementById('station1PreviousScore').textContent = previousResults.station1Score + '/10';
+                document.getElementById('physicsPreviousScore').textContent = previousResults.physicsScore + '/20';
+                document.getElementById('mathPreviousScore').textContent = previousResults.mathScore + '/20';
+                document.getElementById('totalPreviousScore').textContent = previousResults.totalScore + '/50';
+            }
+        }
+        
+        function startStation1() {
+            // Hide initial notification
+            document.getElementById('initialNotification').style.display = 'none';
+            
+            // Show station 1 container
+            document.getElementById('station1Container').style.display = 'block';
+            
+            // Load first question
+            loadStation1Question();
+        }
+        
+        function loadStation1Question() {
+            // Update question number
+            document.getElementById('station1QuestionNumber').textContent = currentStation1Question + 1;
+            
+            // Load question text
+            document.getElementById('station1QuestionText').textContent = station1Questions[currentStation1Question].text;
+            
+            // Reset timer
+            clearInterval(station1Timer);
+            const timerProgress = document.getElementById('station1TimerProgress');
+            timerProgress.style.width = '100%';
+            
+            // Start 20-second timer
+            let timeLeft = 20;
+            station1Timer = setInterval(() => {
+                timeLeft--;
+                timerProgress.style.width = (timeLeft / 20) * 100 + '%';
                 
-                // Find the distance between now and the count down date
-                const distance = testDate - now;
-                
-                // Time calculations for days, hours, minutes and seconds
-                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-                
-                // Display the result
-                document.getElementById("days").textContent = days.toString().padStart(2, '0');
-                document.getElementById("hours").textContent = hours.toString().padStart(2, '0');
-                document.getElementById("minutes").textContent = minutes.toString().padStart(2, '0');
-                document.getElementById("seconds").textContent = seconds.toString().padStart(2, '0');
-                
-                // If the count down is finished, clear the interval
-                if (distance < 0) {
-                    clearInterval(countdownInterval);
-                    document.getElementById("days").textContent = "00";
-                    document.getElementById("hours").textContent = "00";
-                    document.getElementById("minutes").textContent = "00";
-                    document.getElementById("seconds").textContent = "00";
+                if (timeLeft <= 0) {
+                    clearInterval(station1Timer);
+                    // Auto-answer "no" if time runs out
+                    answerStation1Question('no');
                 }
             }, 1000);
+        }
+        
+        function answerStation1Question(answer) {
+            // Store answer
+            station1Answers.push(answer);
+            
+            // Move to next question or show results
+            currentStation1Question++;
+            if (currentStation1Question < station1Questions.length) {
+                loadStation1Question();
+            } else {
+                clearInterval(station1Timer);
+                showStation1Results();
+            }
+        }
+        
+        function showStation1Results() {
+            // Hide station 1 container
+            document.getElementById('station1Container').style.display = 'none';
+            
+            // Count "yes" answers
+            const yesCount = station1Answers.filter(answer => answer === 'yes').length;
+            
+            // Determine result text based on yes count
+            let resultText = '';
+            if (yesCount === 10) {
+                resultText = 'انت رائع , متألق و مبدع و واثق من نفسه , ما عليك إلا الحرص على البقاء على نفس السلوك طوال مسيرتك الدراسية';
+            } else if (yesCount === 5) {
+                resultText = 'يبدو انك تعاني بعض المشاكل التي وقد تعيقك من بلوغ الراحة النفسية و التركيز على دراستك , ما عليك إلا ان تحاول بناء نفسك من جديد , نسيان الماضي و التركيز على مستقبلك و دراستك , شاهد مقاطع فالبودكاست المتعلقة بالصحة النفسية و بناء الثقة  , و لا تخف , الكثير من التلاميذ يعانون ما تعانيه توكل على الله و امض';
+            } else if (yesCount > 5) {
+                resultText = 'المشاكل البسيطة التي تراها كبيرة هي عبارة عن عقبات سهل تجاوزها, ما عليك إلا التركيز على نفسك , دراستك , و صحتك النفسية , إعتمد روتينا جديدا في حياتك و قم ببناء الثقة الكاملة في نفسك , و امض قدما';
+            } else {
+                resultText = 'يبدو انك تعاني بعض المشاكل التي وقد تعيقك من بلوغ الراحة النفسية و التركيز على دراستك , ما عليك إلا ان تحاول بناء نفسك من جديد , نسيان الماضي و التركيز على مستقبلك و دراستك , شاهد مقاطع فالبودكاست المتعلقة بالصحة النفسية و بناء الثقة  , و لا تخف , الكثير من التلاميذ يعانون ما تعانيه توكل على الله و امض';
+            }
+            
+            // Set result text
+            document.getElementById('station1ResultText').textContent = resultText;
+            
+            // Show results
+            document.getElementById('station1Results').style.display = 'block';
+        }
+        
+        function startStation2() {
+            // Hide station 1 results
+            document.getElementById('station1Results').style.display = 'none';
+            
+            // Show station 2 container
+            document.getElementById('station2Container').style.display = 'block';
+            
+            // Start physics test
+            startPhysicsTest();
+        }
+        
+        function startPhysicsTest() {
+            // Reset physics variables
+            currentPhysicsQuestion = 0;
+            physicsAnswers = [];
+            
+            // Show physics test container
+            document.getElementById('physicsTestContainer').style.display = 'block';
+            document.getElementById('physicsResults').style.display = 'none';
+            
+            // Load first physics question
+            loadPhysicsQuestion();
+        }
+        
+        function loadPhysicsQuestion() {
+            // Update question number
+            document.getElementById('physicsQuestionNumber').textContent = currentPhysicsQuestion + 1;
+            
+            // Load question text
+            document.getElementById('physicsQuestionText').textContent = physicsQuestions[currentPhysicsQuestion].text;
+            
+            // Load options
+            const optionsContainer = document.getElementById('physicsOptionsContainer');
+            optionsContainer.innerHTML = '';
+            
+            physicsQuestions[currentPhysicsQuestion].options.forEach((option, index) => {
+                const button = document.createElement('button');
+                button.className = 'option-btn';
+                button.textContent = option;
+                button.onclick = () => answerPhysicsQuestion(index);
+                optionsContainer.appendChild(button);
+            });
+            
+            // Reset timer
+            clearInterval(physicsTimer);
+            const timerProgress = document.getElementById('physicsTimerProgress');
+            timerProgress.style.width = '100%';
+            
+            // Start 20-second timer
+            let timeLeft = 20;
+            physicsTimer = setInterval(() => {
+                timeLeft--;
+                timerProgress.style.width = (timeLeft / 20) * 100 + '%';
+                
+                if (timeLeft <= 0) {
+                    clearInterval(physicsTimer);
+                    // Auto-answer first option if time runs out
+                    answerPhysicsQuestion(0);
+                }
+            }, 1000);
+        }
+        
+        function answerPhysicsQuestion(answerIndex) {
+            // Store answer
+            physicsAnswers.push(answerIndex);
+            
+            // Move to next question or show results
+            currentPhysicsQuestion++;
+            if (currentPhysicsQuestion < physicsQuestions.length) {
+                loadPhysicsQuestion();
+            } else {
+                clearInterval(physicsTimer);
+                showPhysicsResults();
+            }
+        }
+        
+        function showPhysicsResults() {
+            // Hide physics test container
+            document.getElementById('physicsTestContainer').style.display = 'none';
+            
+            // Calculate score
+            let score = 0;
+            for (let i = 0; i < physicsQuestions.length; i++) {
+                if (physicsAnswers[i] === physicsQuestions[i].correct) {
+                    score += 2; // Each question is worth 2 points
+                }
+            }
+            
+            // Set score
+            document.getElementById('physicsScore').textContent = score;
+            
+            // Show results
+            document.getElementById('physicsResults').style.display = 'block';
+        }
+        
+        function startMathTest() {
+            // Hide physics results
+            document.getElementById('physicsResults').style.display = 'none';
+            
+            // Reset math variables
+            currentMathQuestion = 0;
+            mathAnswers = [];
+            
+            // Show math test container
+            document.getElementById('mathTestContainer').style.display = 'block';
+            document.getElementById('mathResults').style.display = 'none';
+            
+            // Load first math question
+            loadMathQuestion();
+        }
+        
+        function loadMathQuestion() {
+            // Update question number
+            document.getElementById('mathQuestionNumber').textContent = currentMathQuestion + 1;
+            
+            // Load question text
+            document.getElementById('mathQuestionText').textContent = mathQuestions[currentMathQuestion].text;
+            
+            // Load options
+            const optionsContainer = document.getElementById('mathOptionsContainer');
+            optionsContainer.innerHTML = '';
+            
+            mathQuestions[currentMathQuestion].options.forEach((option, index) => {
+                const button = document.createElement('button');
+                button.className = 'option-btn';
+                button.textContent = option;
+                button.onclick = () => answerMathQuestion(index);
+                optionsContainer.appendChild(button);
+            });
+            
+            // Reset timer
+            clearInterval(mathTimer);
+            const timerProgress = document.getElementById('mathTimerProgress');
+            timerProgress.style.width = '100%';
+            
+            // Start 20-second timer
+            let timeLeft = 20;
+            mathTimer = setInterval(() => {
+                timeLeft--;
+                timerProgress.style.width = (timeLeft / 20) * 100 + '%';
+                
+                if (timeLeft <= 0) {
+                    clearInterval(mathTimer);
+                    // Auto-answer first option if time runs out
+                    answerMathQuestion(0);
+                }
+            }, 1000);
+        }
+        
+        function answerMathQuestion(answerIndex) {
+            // Store answer
+            mathAnswers.push(answerIndex);
+            
+            // Move to next question or show results
+            currentMathQuestion++;
+            if (currentMathQuestion < mathQuestions.length) {
+                loadMathQuestion();
+            } else {
+                clearInterval(mathTimer);
+                showMathResults();
+            }
+        }
+        
+        function showMathResults() {
+            // Hide math test container
+            document.getElementById('mathTestContainer').style.display = 'none';
+            
+            // Calculate score
+            let score = 0;
+            for (let i = 0; i < mathQuestions.length; i++) {
+                if (mathAnswers[i] === mathQuestions[i].correct) {
+                    score += 2; // Each question is worth 2 points
+                }
+            }
+            
+            // Set score
+            document.getElementById('mathScore').textContent = score;
+            
+            // Show results
+            document.getElementById('mathResults').style.display = 'block';
+        }
+        
+        function showFinalResults() {
+            // Hide math results
+            document.getElementById('mathResults').style.display = 'none';
+            
+            // Calculate scores
+            const station1Score = station1Answers.filter(answer => answer === 'yes').length;
+            
+            let physicsScore = 0;
+            for (let i = 0; i < physicsQuestions.length; i++) {
+                if (physicsAnswers[i] === physicsQuestions[i].correct) {
+                    physicsScore += 2;
+                }
+            }
+            
+            let mathScore = 0;
+            for (let i = 0; i < mathQuestions.length; i++) {
+                if (mathAnswers[i] === mathQuestions[i].correct) {
+                    mathScore += 2;
+                }
+            }
+            
+            const totalScore = station1Score + physicsScore + mathScore;
+            
+            // Set scores
+            document.getElementById('station1FinalScore').textContent = station1Score + '/10';
+            document.getElementById('physicsFinalScore').textContent = physicsScore + '/20';
+            document.getElementById('mathFinalScore').textContent = mathScore + '/20';
+            document.getElementById('totalFinalScore').textContent = totalScore + '/50';
+            
+            // Save test results to localStorage
+            const testResults = {
+                station1Score: station1Score,
+                physicsScore: physicsScore,
+                mathScore: mathScore,
+                totalScore: totalScore
+            };
+            localStorage.setItem('diagnosticTestResults', JSON.stringify(testResults));
+            localStorage.setItem('diagnosticTestTaken', 'true');
+            
+            // Show final results
+            document.getElementById('finalResults').style.display = 'block';
         }
     </script>
 </body>
 </html>
+
+       
