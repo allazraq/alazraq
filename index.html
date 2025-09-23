@@ -896,6 +896,165 @@
             font-weight: 600;
         }
 
+        /* New styles for summaries room */
+        .summaries-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .summary-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .summary-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(33, 150, 243, 0.2);
+        }
+        
+        .summary-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 3px solid #e3f2fd;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .summary-image:hover {
+            transform: scale(1.02);
+        }
+        
+        .summary-content {
+            padding: 20px;
+        }
+        
+        .summary-title {
+            font-size: 1.2rem;
+            color: #1565c0;
+            margin-bottom: 15px;
+            font-weight: 600;
+            font-family: 'Tajawal', sans-serif !important;
+        }
+        
+        .summary-description {
+            color: #555;
+            margin-bottom: 20px;
+            line-height: 1.6;
+            font-family: 'Tajawal', sans-serif !important;
+        }
+        
+        .download-btn {
+            background: linear-gradient(135deg, #2196f3, #1976d2);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-family: 'Tajawal', sans-serif !important;
+        }
+        
+        .download-btn:hover {
+            background: linear-gradient(135deg, #1976d2, #0d47a1);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(33, 150, 243, 0.3);
+        }
+        
+        .summaries-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .summaries-header h2 {
+            color: #1565c0;
+            font-size: 2rem;
+            margin-bottom: 15px;
+            font-family: 'Tajawal', sans-serif !important;
+        }
+        
+        .summaries-header p {
+            color: #555;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+            font-family: 'Tajawal', sans-serif !important;
+        }
+        
+        /* Image Modal Styles */
+        .image-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        
+        .image-modal-content {
+            max-width: 90%;
+            max-height: 80%;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+            position: relative;
+        }
+        
+        .image-modal-content img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        
+        .image-modal-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s ease;
+            z-index: 2001;
+        }
+        
+        .image-modal-close:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.1);
+        }
+        
+        .image-modal-title {
+            color: white;
+            font-size: 1.5rem;
+            margin-top: 20px;
+            text-align: center;
+            font-family: 'Tajawal', sans-serif !important;
+        }
+
         /* Responsive Design */
         @media (max-width: 768px) {
             .welcome-title {
@@ -935,6 +1094,15 @@
             
             .option-btn {
                 width: 100%;
+            }
+            
+            .summaries-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .image-modal-content {
+                max-width: 95%;
+                max-height: 70%;
             }
         }
     </style>
@@ -1132,10 +1300,72 @@
             </div>
             <h2>غرفة الملخصات</h2>
         </div>
-        <div class="empty-room">
-            <i class="fas fa-file-alt"></i>
-            <h3>الغرفة فارغة مؤقتاً</h3>
-            <p>سيتم إضافة الملخصات قريباً</p>
+        
+        <div class="summaries-header">
+            <h2>ملخصات الرياضيات</h2>
+            <p>مرحباً بك في غرفة الملخصات! هنا ستجد مجموعة من الملخصات المصورة لمفاهيم الرياضيات المهمة. يمكنك النقر على الصورة لعرضها بحجم كبير أو تحميلها.</p>
+        </div>
+        
+        <div class="summaries-grid">
+            <!-- Summary Card 1: Function Definition -->
+            <div class="summary-card">
+                <img src="https://z-cdn-media.chatglm.cn/files/7799d203-8f6c-40e8-a58a-07cf5de1c255_pasted_image_1758625878212.png?auth_key=1790162045-6752e9e4d29b49239c5d6ecb60e3842b-0-0d88fab006a0570c58dc6ee5f3498f65" alt="تعريف الدالة" class="summary-image" onclick="openImageModal('https://z-cdn-media.chatglm.cn/files/7799d203-8f6c-40e8-a58a-07cf5de1c255_pasted_image_1758625878212.png?auth_key=1790162045-6752e9e4d29b49239c5d6ecb60e3842b-0-0d88fab006a0570c58dc6ee5f3498f65', 'تعريف الدالة')">
+                <div class="summary-content">
+                    <h3 class="summary-title">تعريف الدالة</h3>
+                    <p class="summary-description">يشرح هذا الملخص مفهوم الدالة في الرياضيات، مع تعريف المجال والمدى، والعلاقة بين المدخلات والمخرجات.</p>
+                    <button class="download-btn" onclick="downloadImage('https://z-cdn-media.chatglm.cn/files/7799d203-8f6c-40e8-a58a-07cf5de1c255_pasted_image_1758625878212.png?auth_key=1790162045-6752e9e4d29b49239c5d6ecb60e3842b-0-0d88fab006a0570c58dc6ee5f3498f65', 'تعريف_الدالة.png')">
+                        <i class="fas fa-download"></i> تحميل الملخص
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Summary Card 2: Function Derivative -->
+            <div class="summary-card">
+                <img src="https://z-cdn-media.chatglm.cn/files/db868f9d-361c-4a89-81d4-1ae8c52e3a38_pasted_image_1758625902952.png?auth_key=1790162045-587df36588734486a2b7c4b18ba64924-0-935832c7a0b01df4afcbb94ba16f93c2" alt="مشتقة الدالة" class="summary-image" onclick="openImageModal('https://z-cdn-media.chatglm.cn/files/db868f9d-361c-4a89-81d4-1ae8c52e3a38_pasted_image_1758625902952.png?auth_key=1790162045-587df36588734486a2b7c4b18ba64924-0-935832c7a0b01df4afcbb94ba16f93c2', 'مشتقة الدالة')">
+                <div class="summary-content">
+                    <h3 class="summary-title">مشتقة الدالة</h3>
+                    <p class="summary-description">يغطي هذا الملخص تعريف مشتقة الدالة، مع شرح مفهوم الزيادة في المتغير ونسبة التغير والحد.</p>
+                    <button class="download-btn" onclick="downloadImage('https://z-cdn-media.chatglm.cn/files/db868f9d-361c-4a89-81d4-1ae8c52e3a38_pasted_image_1758625902952.png?auth_key=1790162045-587df36588734486a2b7c4b18ba64924-0-935832c7a0b01df4afcbb94ba16f93c2', 'مشتقة_الدالة.png')">
+                        <i class="fas fa-download"></i> تحميل الملخص
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Summary Card 3: Function Graphs -->
+            <div class="summary-card">
+                <img src="https://z-cdn-media.chatglm.cn/files/ce9862d0-2595-4759-afee-7c00f37c4d7b_pasted_image_1758625919563.png?auth_key=1790162045-e0717cd94cb44896a51308015e4d3276-0-552e79a4bac3dd9702480e8c8f2da6de" alt="تمثيل الدوال بيانياً" class="summary-image" onclick="openImageModal('https://z-cdn-media.chatglm.cn/files/ce9862d0-2595-4759-afee-7c00f37c4d7b_pasted_image_1758625919563.png?auth_key=1790162045-e0717cd94cb44896a51308015e4d3276-0-552e79a4bac3dd9702480e8c8f2da6de', 'تمثيل الدوال بيانياً')">
+                <div class="summary-content">
+                    <h3 class="summary-title">تمثيل الدوال بيانياً</h3>
+                    <p class="summary-description">يوضح هذا الملخص العلاقة بين الدوال وتمثيلها البياني، مع أمثلة على دوال مثلثية وتربيعية.</p>
+                    <button class="download-btn" onclick="downloadImage('https://z-cdn-media.chatglm.cn/files/ce9862d0-2595-4759-afee-7c00f37c4d7b_pasted_image_1758625919563.png?auth_key=1790162045-e0717cd94cb44896a51308015e4d3276-0-552e79a4bac3dd9702480e8c8f2da6de', 'تمثيل_الدوال_بيانيا.png')">
+                        <i class="fas fa-download"></i> تحميل الملخص
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Summary Card 4: Function Monotonicity -->
+            <div class="summary-card">
+                <img src="https://z-cdn-media.chatglm.cn/files/2023d34c-6d33-4676-b1a7-6315e7abdb99_pasted_image_1758625944826.png?auth_key=1790162045-dc197a149d874452b0bdccb256265eb2-0-f66f12be36540317de958414fa249b57" alt="اتساق الدوال" class="summary-image" onclick="openImageModal('https://z-cdn-media.chatglm.cn/files/2023d34c-6d33-4676-b1a7-6315e7abdb99_pasted_image_1758625944826.png?auth_key=1790162045-dc197a149d874452b0bdccb256265eb2-0-f66f12be36540317de958414fa249b57', 'اتساق الدوال')">
+                <div class="summary-content">
+                    <h3 class="summary-title">اتساق الدوال</h3>
+                    <p class="summary-description">يشرح هذا الملخص مفهوم اتساق الدوال (الزيادة والنقصان والثبات) مع أمثلة على دوال أسية وثابتة وجذرية.</p>
+                    <button class="download-btn" onclick="downloadImage('https://z-cdn-media.chatglm.cn/files/2023d34c-6d33-4676-b1a7-6315e7abdb99_pasted_image_1758625944826.png?auth_key=1790162045-dc197a149d874452b0bdccb256265eb2-0-f66f12be36540317de958414fa249b57', 'اتساق_الدوال.png')">
+                        <i class="fas fa-download"></i> تحميل الملخص
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Summary Card 5: Function Types -->
+            <div class="summary-card">
+                <img src="https://z-cdn-media.chatglm.cn/files/814260e5-11c2-4768-92b2-ea2c778941e6_pasted_image_1758625958522.png?auth_key=1790162045-818b3669f6334d5082ca7e1791adc813-0-5c4030fbc28b668e30940f13a4b28976" alt="أنواع الدوال" class="summary-image" onclick="openImageModal('https://z-cdn-media.chatglm.cn/files/814260e5-11c2-4768-92b2-ea2c778941e6_pasted_image_1758625958522.png?auth_key=1790162045-818b3669f6334d5082ca7e1791adc813-0-5c4030fbc28b668e30940f13a4b28976', 'أنواع الدوال')">
+                <div class="summary-content">
+                    <h3 class="summary-title">أنواع الدوال</h3>
+                    <p class="summary-description">يستعرض هذا الملخص أنواع الدوال المختلفة مثل الدوال الزائدة والناقصة والزوجية والفردية مع خصائص كل نوع.</p>
+                    <button class="download-btn" onclick="downloadImage('https://z-cdn-media.chatglm.cn/files/814260e5-11c2-4768-92b2-ea2c778941e6_pasted_image_1758625958522.png?auth_key=1790162045-818b3669f6334d5082ca7e1791adc813-0-5c4030fbc28b668e30940f13a4b28976', 'أنواع_الدوال.png')">
+                        <i class="fas fa-download"></i> تحميل الملخص
+                    </button>
+                </div>
+            </div>
         </div>
     </div>
 
@@ -1348,6 +1578,17 @@
         </div>
     </div>
 
+    <!-- Image Modal -->
+    <div id="imageModal" class="image-modal">
+        <button class="image-modal-close" onclick="closeImageModal()">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="image-modal-content">
+            <img id="modalImage" src="" alt="">
+        </div>
+        <h3 id="modalImageTitle" class="image-modal-title"></h3>
+    </div>
+
     <script>
         let selectedProfile = '';
         
@@ -1525,7 +1766,7 @@
                 text: "ما هي الفيزياء", 
                 options: [
                     "الفيزياء هو العلم الذي يفسر كيفية عمل الكون من خلال دراسة المادة والطاقة وتفاعلاتهما.",
-                    "الفيزياء هي العلم الذي يدرس تكوين العناصر الكيميائية والتفاعلات بينها"
+                    "الفيزياء هو العلم الذي يدرس تكوين العناصر الكيميائية والتفاعلات بينها"
                 ],
                 correct: 0
             },
@@ -2062,8 +2303,84 @@
             // Show final results
             document.getElementById('finalResults').style.display = 'block';
         }
+        
+        // New function to download images
+        function downloadImage(url, filename) {
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = filename;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            
+            // Show a notification that download has started
+            showNotification('جاري تحميل الملخص...');
+        }
+        
+        // Function to show notification
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'notification';
+            notification.textContent = message;
+            notification.style.position = 'fixed';
+            notification.style.bottom = '20px';
+            notification.style.left = '50%';
+            notification.style.transform = 'translateX(-50%)';
+            notification.style.backgroundColor = '#4caf50';
+            notification.style.color = 'white';
+            notification.style.padding = '15px 25px';
+            notification.style.borderRadius = '30px';
+            notification.style.boxShadow = '0 5px 15px rgba(0,0,0,0.2)';
+            notification.style.zIndex = '1000';
+            notification.style.fontFamily = 'Tajawal, sans-serif';
+            notification.style.fontWeight = '600';
+            
+            document.body.appendChild(notification);
+            
+            // Remove notification after 3 seconds
+            setTimeout(() => {
+                notification.style.opacity = '0';
+                notification.style.transition = 'opacity 0.5s ease';
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 500);
+            }, 3000);
+        }
+        
+        // Function to open image modal
+        function openImageModal(imageSrc, imageTitle) {
+            const modal = document.getElementById('imageModal');
+            const modalImage = document.getElementById('modalImage');
+            const modalTitle = document.getElementById('modalImageTitle');
+            
+            modalImage.src = imageSrc;
+            modalTitle.textContent = imageTitle;
+            
+            modal.style.display = 'flex';
+            
+            // Prevent body from scrolling when modal is open
+            document.body.style.overflow = 'hidden';
+        }
+        
+        // Function to close image modal
+        function closeImageModal() {
+            const modal = document.getElementById('imageModal');
+            modal.style.display = 'none';
+            
+            // Re-enable body scrolling
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Close modal when clicking outside the image
+        window.onclick = function(event) {
+            const modal = document.getElementById('imageModal');
+            if (event.target === modal) {
+                closeImageModal();
+            }
+        }
     </script>
 </body>
 </html>
 
        
+
