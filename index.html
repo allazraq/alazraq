@@ -839,7 +839,7 @@
             padding: 30px;
             border-radius: 15px;
             text-align: center;
-            border: 2px solid #ffe0b2;
+            border: 2px solid #ffe0b2';
         }
 
         .test-already-taken-title {
@@ -1156,6 +1156,64 @@
             line-height: 1.6;
             font-family: 'Tajawal', sans-serif !important;
         }
+        
+        /* Welcome Notification Styles */
+        .welcome-notification {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            max-width: 350px;
+            z-index: 3000;
+            transform: translateY(150%);
+            transition: transform 0.5s ease;
+            font-family: 'Tajawal', sans-serif !important;
+        }
+        
+        .welcome-notification.show {
+            transform: translateY(0);
+        }
+        
+        .welcome-notification-image {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #2196f3;
+            flex-shrink: 0;
+        }
+        
+        .welcome-notification-content {
+            flex-grow: 1;
+        }
+        
+        .welcome-notification-title {
+            font-weight: 600;
+            color: #1565c0;
+            margin-bottom: 5px;
+            font-size: 1rem;
+        }
+        
+        .welcome-notification-text {
+            color: #333;
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+        
+        .welcome-notification-close {
+            background: none;
+            border: none;
+            color: #666;
+            cursor: pointer;
+            font-size: 16px;
+            flex-shrink: 0;
+        }
 
         /* Responsive Design */
         @media (max-width: 768px) {
@@ -1210,12 +1268,30 @@
             .post-card {
                 max-width: 100%;
             }
+            
+            .welcome-notification {
+                left: 10px;
+                right: 10px;
+                max-width: none;
+            }
         }
     </style>
 </head>
 <body>
     <!-- Lighting Effect -->
     <div class="light-effect"></div>
+
+    <!-- Welcome Notification -->
+    <div id="welcomeNotification" class="welcome-notification">
+        <img src="https://z-cdn-media.chatglm.cn/files/9a1b6680-a81f-4094-8d26-ef77e36a4388_pasted_image_1758291877655.png?auth_key=1789828691-f71048ae054547329fb0f5bb5ca9ac03-0-dfec1f59cefa644fb03d536b81638c7d" alt="Notification Sender" class="welcome-notification-image">
+        <div class="welcome-notification-content">
+            <h4 class="welcome-notification-title">مرحباً بك</h4>
+            <p class="welcome-notification-text">عساك بخير. مقولة اليوم, تعب اليوم = راحة الغد</p>
+        </div>
+        <button class="welcome-notification-close" onclick="closeWelcomeNotification()">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
 
     <!-- Welcome Page -->
     <div id="welcomePage" class="welcome-container">
@@ -1888,6 +1964,9 @@
                 document.getElementById('welcomePage').style.display = 'none';
                 document.getElementById('dashboard').style.display = 'block';
             }
+            
+            // Show welcome notification
+            showWelcomeNotification();
         });
         
         // Diagnostic Test Functions
@@ -2514,6 +2593,23 @@
             document.body.style.overflow = 'auto';
         }
         
+        // Function to show welcome notification
+        function showWelcomeNotification() {
+            const notification = document.getElementById('welcomeNotification');
+            notification.classList.add('show');
+            
+            // Hide notification after 5 seconds
+            setTimeout(() => {
+                notification.classList.remove('show');
+            }, 5000);
+        }
+        
+        // Function to close welcome notification
+        function closeWelcomeNotification() {
+            const notification = document.getElementById('welcomeNotification');
+            notification.classList.remove('show');
+        }
+        
         // Close modal when clicking outside the image
         window.onclick = function(event) {
             const modal = document.getElementById('imageModal');
@@ -2524,4 +2620,7 @@
     </script>
 </body>
 </html>
-           
+
+                        
+
+
